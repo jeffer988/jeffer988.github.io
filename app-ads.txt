@@ -1,3 +1,1 @@
-# Pulse Escape Studio
-# AdMob publisher ID pending account verification.
-# This file will be updated with the authorized seller line before production ads are enabled.
+google.com, pub-6318754437368234, DIRECT, f08c47fec0942fa0
